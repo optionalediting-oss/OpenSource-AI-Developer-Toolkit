@@ -1,0 +1,25 @@
+# Glossary: AI, 3D & Developer Tools
+
+- **AI model:** learned parameters used to perform a task such as text generation, image synthesis, speech recognition, or 3D generation.
+- **Checkpoint:** saved model weights for a particular model/version.
+- **Inference:** running a trained model to produce an output.
+- **VRAM:** GPU memory used by model weights, activations, textures, and rendering workloads.
+- **Quantization:** reducing numerical precision to lower memory and sometimes improve inference speed, with possible quality trade-offs.
+- **MCP:** Model Context Protocol, a standard for connecting AI assistants to external tools and data sources.
+- **Mesh:** 3D geometry made of vertices, edges, and faces.
+- **Topology:** how mesh vertices, edges, and faces are connected.
+- **Retopology:** rebuilding mesh topology for cleaner deformation or performance.
+- **UV mapping:** mapping 2D texture coordinates onto a 3D surface.
+- **PBR:** physically based rendering; material workflow using properties such as base color, roughness, and metallic.
+- **Normal map:** texture encoding surface direction detail for lighting.
+- **LOD:** level of detail; alternate mesh/texture versions used at different viewing distances.
+- **Rig:** skeleton and controls used to pose or animate a model.
+- **Skinning:** mapping mesh vertices to bones with weights.
+- **Photogrammetry:** reconstructing 3D geometry from overlapping photographs.
+- **Gaussian splatting:** scene representation using 3D Gaussian primitives for view synthesis.
+- **glTF/GLB:** open standard for efficient delivery of 3D scenes and assets; GLB is its binary container form.
+- **USD:** OpenUSD scene-description ecosystem for complex 3D pipelines.
+- **API:** interface allowing software systems to communicate.
+- **Rate limit:** cap on API requests over a period.
+- **Latency:** time taken to return a result.
+- **Reproducibility:** ability to repeat a workflow with recorded versions, settings, and inputs.
