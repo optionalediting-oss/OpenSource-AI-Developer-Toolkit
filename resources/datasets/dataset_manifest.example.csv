@@ -1,0 +1,2 @@
+dataset_name,source_url,version_or_revision,license,attribution_required,personal_data,commercial_use,sha256,checked_on,notes
+Example Dataset,https://example.org/dataset,1.0,VERIFY,yes,unknown,VERIFY,replace-with-sha256,YYYY-MM-DD,Replace every example field before use
