@@ -11,6 +11,12 @@ A practical directory of AI, 3D creation, digital content, developer infrastruct
 - [Licensing & safe use](docs/licensing.md) — license and commercial-use checks.
 - [Maintainer's public repository index](docs/maintainer-public-repositories.md) — selected useful public projects organized by category.
 
+## Downloadable ready-to-use files
+- [Resource pack index](resources/README.md) — original scripts and starter configs with direct download instructions.
+- [Blender batch render](resources/blender/batch_render.py) · [Export selected objects](resources/blender/export_selected.py) · [Mesh audit](resources/blender/mesh_audit.py)
+- [AI API client](resources/python-ai/chat_client.py) · [AI environment template](resources/python-ai/.env.example) · [Dependencies](resources/python-ai/requirements.txt)
+- [Project backup utility](resources/automation/backup_project.py)
+
 ## Main handbook
 - [Ultimate all-in-one guide](ULTIMATE-GUIDE.md) — advanced workflows, 3D pipeline, AI model selection, hardware planning, security, QA, and learning roadmap.
 - [Expanded tools index](docs/tools-index.md) — 3D, AI, image/video/audio, engines, agents, APIs, and learning resources.
