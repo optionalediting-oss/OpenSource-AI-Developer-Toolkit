@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "local-text-helper": {
+      "command": "/ABSOLUTE/PATH/TO/.venv/bin/python",
+      "args": ["/ABSOLUTE/PATH/TO/python_server.py"],
+      "env": {}
+    }
+  }
+}
