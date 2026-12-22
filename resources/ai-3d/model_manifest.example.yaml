@@ -1,0 +1,14 @@
+# Copy to model_manifest.yaml and complete before using model files.
+name: "replace-with-model-name"
+source_repository: "https://github.com/owner/project"
+revision_or_tag: "exact-commit-or-release"
+weights_source: "official-download-page"
+code_license: "SPDX-ID-or-link"
+weights_license: "SPDX-ID-or-link"
+dataset_license: "SPDX-ID-or-link-or-unknown"
+commercial_use_allowed: "verify-before-use"
+minimum_vram_gb: null
+tested_gpu: "not-tested"
+tested_os: "not-tested"
+notes: "Record required dependencies and known restrictions."
+last_checked: "YYYY-MM-DD"
