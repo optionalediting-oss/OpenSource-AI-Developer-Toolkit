@@ -9,6 +9,7 @@ A practical directory of AI, 3D creation, digital content, developer infrastruct
 - [Agents & automation](docs/agents-automation.md) — coding agents, MCP integrations, reusable skills.
 - [APIs & datasets](docs/apis-datasets.md) — public APIs, model gateways, datasets.
 - [Licensing & safe use](docs/licensing.md) — license and commercial-use checks.
+- [Maintainer's public repository index](docs/maintainer-public-repositories.md) — selected useful public projects organized by category.
 
 ## Suggested workflows
 - **3D asset:** Blender → generate/source model → topology cleanup → UV/PBR → rig/animate → optimize → export and validate.
