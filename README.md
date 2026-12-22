@@ -33,3 +33,12 @@ A practical directory of AI, 3D creation, digital content, developer infrastruct
 This is a discovery index, not a mirror. Projects remain hosted by their original authors. We link to upstream sources and write short descriptions; we do not copy third-party code, model weights, datasets, binaries, or assets by default. Public visibility does not automatically grant reuse or commercial rights. Private repositories and private project information are excluded.
 
 Contribute official URLs, factual summaries, license links, compatibility notes, and date checked. See [CONTRIBUTING](CONTRIBUTING.md) and [licensing guide](docs/licensing.md).
+## Downloadable starter packs
+The repository now includes original, editable files—not only upstream links:
+- [AI 3D setup and inference client](resources/ai-3d/README.md)
+- [MCP server and client configuration](resources/mcp/README.md)
+- [Dataset downloader and provenance template](resources/datasets/README.md)
+- [Python package template](resources/python-starter/README.md)
+- [C++20 CMake template](resources/cpp-starter/README.md)
+- [Blender scripts and utilities](resources/blender/README.md)
+- [Complete downloadable resource index](resources/README.md)
