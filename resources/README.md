@@ -26,3 +26,26 @@ curl -L https://raw.githubusercontent.com/optionalediting-oss/OpenSource-AI-Deve
 - Blender scripts must be run by Blender's bundled Python, not ordinary system Python.
 - AI API compatibility varies by provider. Never commit real API keys.
 - Third-party models, assets, datasets, and applications are not bundled here. Their licenses and download terms remain with their authors.
+
+## AI 3D starter files
+- [AI 3D setup guide](ai-3d/README.md)
+- [Linux environment setup](ai-3d/setup_env.sh)
+- [Windows environment setup](ai-3d/setup_env.ps1)
+- [Generic image-to-3D API client](ai-3d/image_to_3d_client.py) — connect to your own local inference server.
+- [Model provenance manifest](ai-3d/model_manifest.example.yaml)
+
+## MCP starter files
+- [MCP setup guide](mcp/README.md)
+- [Example client configuration](mcp/mcp_config.example.json)
+- [Minimal Python MCP server](mcp/python_server.py)
+- [MCP dependencies](mcp/requirements.txt)
+
+## Dataset utilities
+- [Dataset download guide](datasets/README.md)
+- [HTTP(S) download + SHA-256 verification](datasets/download_dataset.py)
+- [Dataset provenance CSV template](datasets/dataset_manifest.example.csv)
+
+## Developer project templates
+- [Python package starter](python-starter/README.md) · [pyproject.toml](python-starter/pyproject.toml) · [CLI source](python-starter/src/starter_utility/cli.py)
+- [C++20 CMake starter](cpp-starter/README.md) · [CMakeLists.txt](cpp-starter/CMakeLists.txt) · [main.cpp](cpp-starter/src/main.cpp)
+- [Blender utilities guide](blender/README.md) · [Material report](blender/material_report.py)
