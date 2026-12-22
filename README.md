@@ -11,6 +11,12 @@ A practical directory of AI, 3D creation, digital content, developer infrastruct
 - [Licensing & safe use](docs/licensing.md) — license and commercial-use checks.
 - [Maintainer's public repository index](docs/maintainer-public-repositories.md) — selected useful public projects organized by category.
 
+## Main handbook
+- [Ultimate all-in-one guide](ULTIMATE-GUIDE.md) — advanced workflows, 3D pipeline, AI model selection, hardware planning, security, QA, and learning roadmap.
+- [Expanded tools index](docs/tools-index.md) — 3D, AI, image/video/audio, engines, agents, APIs, and learning resources.
+- [Installation & setup](docs/installation-and-setup.md) — environment setup, Git, GPU, Blender, and troubleshooting.
+- [Glossary](docs/glossary.md) — key AI, 3D, graphics, and developer terms.
+
 ## Suggested workflows
 - **3D asset:** Blender → generate/source model → topology cleanup → UV/PBR → rig/animate → optimize → export and validate.
 - **AI automation:** choose an MCP integration → grant minimum permissions → review actions and diffs.
