@@ -1,0 +1,74 @@
+name: Suggest a resource
+description: Recommend an official AI, 3D, graphics, developer, API, or dataset resource.
+title: "[Resource]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Please submit official links and verifiable facts. Do not upload third-party files or claim commercial rights without evidence."
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official project URL
+      description: Link to the original author's repository or official website.
+      placeholder: "https://github.com/owner/project"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - AI models and media
+        - 3D creation and asset pipelines
+        - Game engines and graphics
+        - Coding agents and MCP
+        - APIs and developer tools
+        - Datasets
+        - Automation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What does it do?
+      description: Keep the summary factual and concise.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License or terms URL
+      description: Enter the official license/model-card/terms link, or write "unverified".
+    validations:
+      required: true
+  - type: input
+    id: compatibility
+    attributes:
+      label: Compatibility
+      placeholder: "Operating systems, engine/runtime versions, hardware requirements"
+    validations:
+      required: false
+  - type: input
+    id: checked
+    attributes:
+      label: Date checked
+      placeholder: "YYYY-MM-DD"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I linked the official source and did not upload unlicensed third-party material.
+          required: true
+        - label: I checked that the resource is not already listed.
+          required: true
