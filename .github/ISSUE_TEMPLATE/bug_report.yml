@@ -1,0 +1,43 @@
+name: Bug report or broken link
+description: Report an incorrect instruction, broken link, or problem in a starter file.
+title: "[Bug]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not include API keys, passwords, private URLs, or personal data."
+  - type: input
+    id: location
+    attributes:
+      label: Which page, file, or link is affected?
+      placeholder: "docs/tools-index.md or resources/blender/batch_render.py"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Include the URL or exact error message where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ... 2. Follow ... 3. See ..."
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "OS, Python/Blender version, engine version, etc."
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked that this has not already been reported.
+          required: true
