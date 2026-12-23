@@ -1,51 +1,48 @@
 # Ready-to-use resource packs
 
-These are original starter files maintained in this repository—not just links to other websites. Download the raw file, edit the configuration section, then follow the run instructions.
+This folder contains original, editable starter utilities maintained in this repository. These files are examples to adapt—not turnkey production systems and not copies of third-party asset packs.
 
-## Blender automation
-- [Batch render a scene](blender/batch_render.py) — command-line/background render with output settings.
-- [Export selected objects](blender/export_selected.py) — export selected objects to GLB or FBX.
-- [Mesh audit report](blender/mesh_audit.py) — report polygon count, dimensions, transforms, and missing materials.
+## Find a resource
 
-## Python AI integration
-- [OpenAI-compatible API client](python-ai/chat_client.py) — minimal chat-completions client for compatible hosted/local endpoints.
-- [Environment template](python-ai/.env.example) — API URL, key, and model configuration.
-- [Python dependencies](python-ai/requirements.txt) — minimal dependencies.
+| Category | What's included | Start here |
+|---|---|---|
+| Blender | Batch render, export selected objects, mesh audit, material report | [Blender utilities](blender/README.md) |
+| AI 3D | Environment setup, generic image-to-3D API client, model provenance manifest | [AI 3D pack](ai-3d/README.md) |
+| MCP | Example client config, minimal Python MCP server, dependencies | [MCP pack](mcp/README.md) |
+| Datasets | HTTP(S) downloader, SHA-256 verification, provenance CSV | [Dataset utilities](datasets/README.md) |
+| Python AI | OpenAI-compatible chat client and environment template | [Python AI files](python-ai/) |
+| Automation | Timestamped project backup utility with exclusions and retention | [Backup script](automation/backup_project.py) |
+| Python starter | Installable Python package template | [Python package](python-starter/README.md) |
+| C++ starter | C++20 and CMake starter project | [C++ template](cpp-starter/README.md) |
 
-## Automation
-- [Safe project backup script](automation/backup_project.py) — timestamped ZIP backup with exclusions and retention.
+## Direct downloads
 
-## Downloading
-Open a file and choose **Raw** or use its direct raw URL. Example:
+Use the **Raw** button on a file page, or download a file from the command line.
+
+Example:
+
 ```bash
 curl -L https://raw.githubusercontent.com/optionalediting-oss/OpenSource-AI-Developer-Toolkit/main/resources/blender/batch_render.py -o batch_render.py
 ```
 
-## Important
-- Scripts are starter utilities; test on copies before using them on valuable projects.
-- Blender scripts must be run by Blender's bundled Python, not ordinary system Python.
-- AI API compatibility varies by provider. Never commit real API keys.
-- Third-party models, assets, datasets, and applications are not bundled here. Their licenses and download terms remain with their authors.
+Replace the path at the end of the URL to download another file. For a complete project folder, use Git clone or download the repository ZIP.
 
-## AI 3D starter files
-- [AI 3D setup guide](ai-3d/README.md)
-- [Linux environment setup](ai-3d/setup_env.sh)
-- [Windows environment setup](ai-3d/setup_env.ps1)
-- [Generic image-to-3D API client](ai-3d/image_to_3d_client.py) — connect to your own local inference server.
-- [Model provenance manifest](ai-3d/model_manifest.example.yaml)
+## Before running anything
 
-## MCP starter files
-- [MCP setup guide](mcp/README.md)
-- [Example client configuration](mcp/mcp_config.example.json)
-- [Minimal Python MCP server](mcp/python_server.py)
-- [MCP dependencies](mcp/requirements.txt)
+- Read the README inside the resource's folder.
+- Run scripts on copies or test projects first; keep backups of valuable work.
+- Use Blender's bundled Python for Blender scripts.
+- Create your own virtual environment for Python utilities where practical.
+- Review dependencies and permissions before installing tools.
+- AI API compatibility varies by provider. Keep real API keys in environment variables or a secrets manager—never commit them.
+- Do not use example credentials or endpoint values as real credentials.
 
-## Dataset utilities
-- [Dataset download guide](datasets/README.md)
-- [HTTP(S) download + SHA-256 verification](datasets/download_dataset.py)
-- [Dataset provenance CSV template](datasets/dataset_manifest.example.csv)
+## Third-party resources
 
-## Developer project templates
-- [Python package starter](python-starter/README.md) · [pyproject.toml](python-starter/pyproject.toml) · [CLI source](python-starter/src/starter_utility/cli.py)
-- [C++20 CMake starter](cpp-starter/README.md) · [CMakeLists.txt](cpp-starter/CMakeLists.txt) · [main.cpp](cpp-starter/src/main.cpp)
-- [Blender utilities guide](blender/README.md) · [Material report](blender/material_report.py)
+Third-party models, assets, datasets, and applications are not bundled here unless a file explicitly says otherwise. Their licenses, attribution requirements, and download terms remain with their original authors. Read the [licensing guide](../docs/licensing.md) before redistribution or commercial use.
+
+## Report a problem or suggest an addition
+
+- [Suggest a resource](https://github.com/optionalediting-oss/OpenSource-AI-Developer-Toolkit/issues/new?template=resource_suggestion.yml)
+- [Report a bug or broken link](https://github.com/optionalediting-oss/OpenSource-AI-Developer-Toolkit/issues/new?template=bug_report.yml)
+- [Contribution guide](../CONTRIBUTING.md)
